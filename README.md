@@ -6,6 +6,15 @@ AINode turns a model and an NVIDIA GPU into a local inference API and browser wo
 It is for developers and operators who manage their own Linux GPU machines, alone or in a cluster.
 This repository contains the orchestrator, dashboard, installer, catalog recipes, benchmarks and tests; model engines run in separate containers.
 
+## What is this?
+
+AINode is free, open-source software for running AI models on your own computers instead of renting them from a cloud service.
+You install it on a Linux machine with a compatible NVIDIA GPU, open a web page, choose a model and start chatting.
+Your own apps can use the same model through an API, and you can fine-tune models on your own data.
+If you have several machines, you can join them into a cluster and run a model across more than one.
+
+It is for developers, and anyone comfortable looking after their own Linux GPU machines.
+
 ## Results
 
 These are historical measurements on the hardware and software named in each linked run, not promises for another GPU or this source snapshot.
